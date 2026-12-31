@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14213d">
+  <meta name="description" content="Encuentra el n-ésimo número primo mediante una aplicación web ligera.">
+  <title>Buscador del n-ésimo número primo</title>
+  <link rel="stylesheet" href="./css/estilos.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <p class="eyebrow">Matemática · Números primos</p>
+      <h1>Buscador del n-ésimo primo</h1>
+      <p class="intro">
+        Introduce una posición <var>n</var> para encontrar el número primo que ocupa
+        ese lugar en la sucesión.
+      </p>
+    </header>
+
+    <section class="search-panel" aria-labelledby="position-label">
+      <label id="position-label" for="position">Posición del número primo (n)</label>
+      <div class="number-control">
+        <button class="step-button" id="decrement" type="button"
+                aria-label="Disminuir posición en uno">−</button>
+        <input id="position" name="position" type="number" inputmode="numeric"
+               min="1" max="1000000" step="1" value="1"
+               autocomplete="off" aria-describedby="input-help">
+        <button class="step-button" id="increment" type="button"
+                aria-label="Aumentar posición en uno">+</button>
+      </div>
+      <p class="field-help" id="input-help">
+        Introduce un entero positivo entre 1 y 1 000 000.
+      </p>
+      <button class="primary-button" id="search" type="button">
+        Buscar el primo
+      </button>
+    </section>
+
+    <section class="result" id="result" aria-live="polite" aria-atomic="true">
+      <h2 class="result__title">Listo para buscar</h2>
+      <p>Introduce una posición y pulsa «Buscar el primo».</p>
+    </section>
+
+    <footer class="app__footer">
+      Aplicación web autónoma. No requiere bibliotecas ni conexión a Internet.
+    </footer>
+  </main>
+</body>
+</html>
