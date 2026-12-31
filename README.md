@@ -34,24 +34,24 @@ BuscadorPrimos/
 Como la aplicación utiliza módulos JavaScript (`type="module"`), ejecútala
 desde un servidor HTTP local, no abriendo `index.html` directamente con `file://`.
 
-1. Descomprime la carpeta `BuscadorPrimos`.
-2. Abre la carpeta en el Explorador de archivos.
-3. Haz clic en la barra de direcciones, escribe `powershell` y pulsa Enter.
-4. Ejecuta:
+1. Copia las carpetas y archivos en `C:\Proyectos\buscadorPrimos`
+2. Haz clic en la barra de direcciones, escribe `powershell` y pulsa Enter.
+3. Ejecuta:
 
    ```powershell
    py -m http.server 8000
    ```
 
-5. Abre en el navegador:
+4. Abre en el navegador:
 
    ```text
    http://localhost:8000
    ```
 
-6. Para detener el servidor, vuelve a PowerShell y pulsa `Ctrl+C`.
+5. Para detener el servidor, vuelve a PowerShell y pulsa `Ctrl+C`.
 
 Si el comando `py` no está disponible, prueba `python -m http.server 8000`.
+Recuerda que debes tener instalado `Python 3.14.11`
 
 ## Uso
 
